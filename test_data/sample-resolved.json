@@ -1,0 +1,41 @@
+{
+  "status": "resolved",
+  "orgId": 1,
+  "alerts": [
+    {
+      "status": "resolved",
+      "labels": {
+        "alertname": "CPU High",
+        "instance": "10.20.30.40:9100",
+        "hostname": "app-01",
+        "severity": "critical"
+      },
+      "annotations": {
+        "summary": "CPU usage over 90%",
+        "value": "75.2"
+      },
+      "startsAt": "2025-01-15T00:00:00Z",
+      "endsAt": "2025-01-15T00:05:00Z",
+      "generatorURL": "http://prometheus:9090/graph?g0.expr=cpu_usage&g0.tab=1",
+      "fingerprint": "abc123def456",
+      "values": {
+        "B": "75.2",
+        "Value": 75.2
+      }
+    }
+  ],
+  "groupLabels": {
+    "alertname": "CPU High"
+  },
+  "commonLabels": {
+    "severity": "critical"
+  },
+  "commonAnnotations": {},
+  "externalURL": "http://grafana:3000",
+  "version": "4",
+  "groupKey": "{}:{alertname=\"CPU High\"}",
+  "truncatedAlerts": 0,
+  "state": "ok",
+  "title": "[RESOLVED] CPU High",
+  "message": "Alert CPU High is resolved"
+} 

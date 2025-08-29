@@ -1,0 +1,20 @@
+{
+  "alerts": [
+    {
+      "ip": "10.20.30.40",
+      "hostname": "app-01",
+      "resource": "CPU High",
+      "value": "95.4",
+      "severity_code": 3,
+      "status": "firing"
+    },
+    {
+      "ip": "10.20.30.41", 
+      "hostname": "app-02",
+      "resource": "Memory Low",
+      "value": "85.2",
+      "severity_code": 2,
+      "status": "firing"
+    }
+  ]
+} 
